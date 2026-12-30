@@ -1,16 +1,29 @@
-# My First React Project: Simple ToDo List
+# First React Todo
 
-This project is a simple ToDo list application built with React. It allows you to add tasks to a list by typing them into a text field and clicking the "Add" button. Each task appears as a line of text in the list.
+My first React project, developed between January and March 2024.
 
-To remove a task, simply click the "Delete" button next to the task. This will immediately remove the task from the list.
+A simple todo list application for practicing React components,
+state management, event handling, and rendering lists.
 
-Here's a quick overview of how the application works:
-```javascript
-// Add a task
-1. Type your task into the text field.
-2. Click the "Add" button. The task will appear in the list below.
+## Features
 
-// Remove a task
-1. Find the task you want to remove in the list.
-2. Click the "Remove" button next to the task. The task will be immediately removed from the list.
-```
+- Add tasks using a text input.
+- Display tasks in a list.
+- Remove individual tasks.
+
+## Technologies
+
+- JavaScript
+- React
+- Create React App
+- CSS
+
+## Running locally
+
+    npm install
+    npm start
+
+## Archive status
+
+Historical learning project. The original implementation
+and Git history are preserved.
